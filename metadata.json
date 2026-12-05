@@ -1,0 +1,10 @@
+{
+  "name": "NutriLens",
+  "description": "Scan meals, food photos, or dishes to inspect total calories, protein amount, full macronutrient and micronutrient breakdown, health advantages, disadvantages, and a clear Good or Bad nutritional verdict.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
